@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Ablation study of accounting invariant components on \textsc{ReceiptDrift-600}.}
+\label{tab:ablation}
+\begin{tabular}{lrrrr}
+\toprule
+Variant & EM (\%)$\uparrow$ & Fin-EM (\%)$\uparrow$ & SDC (\%)$\downarrow$ & Fallback (\%) \\
+\midrule
+\textbf{Full ReceiptFlow (All 3 Guards)} & 100.0 & 100.0 & 0.0 & 66.7 \\
+w/o Discount Sign Normalization & 100.0 & 100.0 & 0.0 & 80.3 \\
+w/o Line-Item Sum Invariant & 83.3 & 100.0 & 16.7 & 50.0 \\
+w/o Total Equation Invariant & 83.3 & 83.3 & 16.7 & 50.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

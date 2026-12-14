@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Overall performance on \textsc{ReceiptDrift-600} ($N=600$, seed=42). SDC denotes Silent Data Corruption (exiting without error while returning incorrect fields). Sim.~Lat. and Cost assume a lightweight LLM Track~2 (420\,ms/call, \$0.00045/call).}
+\label{tab:main_results}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & EM (\%)$\uparrow$ & Fin-EM (\%)$\uparrow$ & SDC (\%)$\downarrow$ & Fallback (\%) & Sim.~Lat. (ms)$\downarrow$ & Cost/10k (\$)$\downarrow$ \\
+\midrule
+B1: Rule-Only (No Invariant) & 19.7 & 19.7 & 47.0 & 0.0 & 0.7 & 0.00 \\
+B2: Exception-Only Cascade & 66.7 & 83.3 & 33.3 & 33.3 & 140.7 & 1.50 \\
+B3: Semantic-Only (Always Track 2) & 100.0 & 100.0 & 0.0 & 100.0 & 420.4 & 4.50 \\
+\textbf{ReceiptFlow (Ours, Invariant-Gated)} & 100.0 & 100.0 & 0.0 & 66.7 & 280.8 & 3.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

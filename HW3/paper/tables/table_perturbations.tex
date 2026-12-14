@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Per-regime Exact Match (EM) and Silent Data Corruption (SDC) rates (\%, $n=100$ per regime).}
+\label{tab:perturbations}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{2}{c}{B1: Rule-Only} & \multicolumn{2}{c}{B2: Exc.-Cascade} & \multicolumn{2}{c}{B3: Semantic-Only} & \multicolumn{2}{c}{\textbf{ReceiptFlow}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Regime & EM & SDC & EM & SDC & EM & SDC & EM & SDC \\
+\midrule
+T0: Clean DOM & 100 & 0 & 100 & 0 & 100 & 0 & \textbf{100} & \textbf{0} \\
+T1: Sign/Date Format & 18 & 82 & 100 & 0 & 100 & 0 & \textbf{100} & \textbf{0} \\
+T2: CSS Class Rename & 0 & 0 & 100 & 0 & 100 & 0 & \textbf{100} & \textbf{0} \\
+T3: Hidden Discount & 0 & 100 & 0 & 100 & 100 & 0 & \textbf{100} & \textbf{0} \\
+T4: Line-Item Drop & 0 & 100 & 0 & 100 & 100 & 0 & \textbf{100} & \textbf{0} \\
+T5: Full Prose Layout & 0 & 0 & 100 & 0 & 100 & 0 & \textbf{100} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{table}
